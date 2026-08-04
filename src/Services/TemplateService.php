@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Services;
+namespace Moe\Template\Services;
 
 use Dompdf\Dompdf;
-use MOE\Template\Exceptions\TemplateException;
-use MOE\Template\Models\Template;
+use Moe\Template\Exceptions\TemplateException;
+use Moe\Template\Models\Template;
 
 class TemplateService
 {

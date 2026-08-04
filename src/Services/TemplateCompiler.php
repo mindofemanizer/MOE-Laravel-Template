@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Services;
+namespace Moe\Template\Services;
 
-use MOE\Template\Contracts\TemplateEngineInterface;
-use MOE\Template\Models\Template;
+use Moe\Template\Contracts\TemplateEngineInterface;
+use Moe\Template\Models\Template;
 
 class TemplateCompiler
 {

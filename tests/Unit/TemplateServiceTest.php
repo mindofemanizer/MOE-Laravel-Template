@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-use MOE\Template\Facades\Template as TemplateFacade;
-use MOE\Template\Models\Template;
-use MOE\Template\Services\TemplateService;
-use MOE\Template\Tests\TestCase;
+use Moe\Template\Facades\Template as TemplateFacade;
+use Moe\Template\Models\Template;
+use Moe\Template\Services\TemplateService;
+use Moe\Template\Tests\TestCase;
 
 uses(TestCase::class);
 
@@ -62,7 +62,7 @@ it('validates missing required variables', function () {
     ]);
 
     $this->service->render($template, ['wajib_ada' => 'ok']);
-})->throws(\MOE\Template\Exceptions\TemplateException::class);
+})->throws(\Moe\Template\Exceptions\TemplateException::class);
 
 it('extracts variables from template', function () {
     $template = $this->service->create([

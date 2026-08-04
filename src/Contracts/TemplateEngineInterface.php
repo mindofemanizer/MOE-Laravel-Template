@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Contracts;
+namespace Moe\Template\Contracts;
 
 interface TemplateEngineInterface
 {

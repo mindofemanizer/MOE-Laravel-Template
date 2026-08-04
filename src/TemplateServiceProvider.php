@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template;
+namespace Moe\Template;
 
 use Illuminate\Support\ServiceProvider;
-use MOE\Template\Contracts\TemplateEngineInterface;
-use MOE\Template\Contracts\TemplateRendererInterface;
-use MOE\Template\Engines\BladeEngine;
-use MOE\Template\Engines\PlaceholderEngine;
-use MOE\Template\Services\TemplateCompiler;
-use MOE\Template\Services\TemplateService;
+use Moe\Template\Contracts\TemplateEngineInterface;
+use Moe\Template\Contracts\TemplateRendererInterface;
+use Moe\Template\Engines\BladeEngine;
+use Moe\Template\Engines\PlaceholderEngine;
+use Moe\Template\Services\TemplateCompiler;
+use Moe\Template\Services\TemplateService;
 
 class TemplateServiceProvider extends ServiceProvider
 {

@@ -11,7 +11,7 @@ Package template engine untuk Laravel — placeholder & Blade, variabel dinamis,
 
 ```bash
 composer require moe/laravel-template
-php artisan vendor:publish --provider="MOE\\Template\\TemplateServiceProvider" --tag="moe-template-config"
+php artisan vendor:publish --provider="Moe\\Template\\TemplateServiceProvider" --tag="moe-template-config"
 php artisan migrate
 ```
 
@@ -20,7 +20,7 @@ php artisan migrate
 ### 1. Buat template
 
 ```php
-use MOE\Template\Facades\Template;
+use Moe\Template\Facades\Template;
 
 $template = Template::create([
     'name' => 'Akta Jual Beli',

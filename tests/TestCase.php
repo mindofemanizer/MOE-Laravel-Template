@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Tests;
+namespace Moe\Template\Tests;
 
 use Orchestra\Testbench\TestCase as Orchestra;
 
@@ -11,7 +11,7 @@ class TestCase extends Orchestra
     protected function getPackageProviders($app): array
     {
         return [
-            \MOE\Template\TemplateServiceProvider::class,
+            \Moe\Template\TemplateServiceProvider::class,
         ];
     }
 

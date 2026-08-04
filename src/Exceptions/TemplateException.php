@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Exceptions;
+namespace Moe\Template\Exceptions;
 
 use RuntimeException;
 

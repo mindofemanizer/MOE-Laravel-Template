@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Engines;
+namespace Moe\Template\Engines;
 
 use Illuminate\View\Factory;
-use MOE\Template\Contracts\TemplateEngineInterface;
+use Moe\Template\Contracts\TemplateEngineInterface;
 
 class BladeEngine implements TemplateEngineInterface
 {

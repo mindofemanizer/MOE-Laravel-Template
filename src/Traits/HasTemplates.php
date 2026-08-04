@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Traits;
+namespace Moe\Template\Traits;
 
 use Illuminate\Database\Eloquent\Relations\MorphMany;
-use MOE\Template\Models\Template;
+use Moe\Template\Models\Template;
 
 trait HasTemplates
 {

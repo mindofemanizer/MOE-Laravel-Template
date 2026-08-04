@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-use MOE\Template\Contracts\TemplateEngineInterface;
-use MOE\Template\Engines\PlaceholderEngine;
-use MOE\Template\Services\TemplateCompiler;
-use MOE\Template\Tests\TestCase;
+use Moe\Template\Contracts\TemplateEngineInterface;
+use Moe\Template\Engines\PlaceholderEngine;
+use Moe\Template\Services\TemplateCompiler;
+use Moe\Template\Tests\TestCase;
 
 uses(TestCase::class);
 
@@ -55,7 +55,7 @@ it('extracts variables from content', function () {
 });
 
 it('compiles template content with data', function () {
-    $template = new \MOE\Template\Models\Template([
+    $template = new \Moe\Template\Models\Template([
         'content' => 'Invoice {{nomor}} untuk {{klien}}',
         'engine' => 'placeholder',
     ]);

@@ -23,18 +23,18 @@
     },
     "autoload": {
         "psr-4": {
-            "MOE\\Template\\": "src/"
+            "Moe\\Template\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "MOE\\Template\\Tests\\": "tests/"
+            "Moe\\Template\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "MOE\\Template\\TemplateServiceProvider"
+                "Moe\\Template\\TemplateServiceProvider"
             ]
         }
     },

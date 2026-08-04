@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Models;
+namespace Moe\Template\Models;
 
 use Illuminate\Database\Eloquent\Model;
 

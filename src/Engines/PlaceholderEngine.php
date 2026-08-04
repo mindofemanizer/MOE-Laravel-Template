@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace MOE\Template\Engines;
+namespace Moe\Template\Engines;
 
-use MOE\Template\Contracts\TemplateEngineInterface;
+use Moe\Template\Contracts\TemplateEngineInterface;
 
 class PlaceholderEngine implements TemplateEngineInterface
 {
