@@ -5,9 +5,6 @@ declare(strict_types=1);
 use Moe\Template\Contracts\TemplateEngineInterface;
 use Moe\Template\Engines\PlaceholderEngine;
 use Moe\Template\Services\TemplateCompiler;
-use Moe\Template\Tests\TestCase;
-
-uses(TestCase::class);
 
 beforeEach(function () {
     $this->compiler = app(TemplateCompiler::class);

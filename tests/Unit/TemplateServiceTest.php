@@ -5,9 +5,6 @@ declare(strict_types=1);
 use Moe\Template\Facades\Template as TemplateFacade;
 use Moe\Template\Models\Template;
 use Moe\Template\Services\TemplateService;
-use Moe\Template\Tests\TestCase;
-
-uses(TestCase::class);
 
 beforeEach(function () {
     $this->service = app(TemplateService::class);
