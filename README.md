@@ -1,6 +1,6 @@
-# MOE Laravel Template
+﻿# MOE Laravel Template
 
-Package template engine untuk Laravel — placeholder & Blade, variabel dinamis, export PDF.
+Package template engine untuk Laravel â€” placeholder & Blade, variabel dinamis, export PDF.
 
 ## Persyaratan
 
@@ -10,7 +10,7 @@ Package template engine untuk Laravel — placeholder & Blade, variabel dinamis,
 ## Instalasi
 
 ```bash
-composer require moe/laravel-template
+composer require moe/laravel-template:dev-main
 php artisan vendor:publish --provider="Moe\\Template\\TemplateServiceProvider" --tag="moe-template-config"
 php artisan migrate
 ```
@@ -128,4 +128,4 @@ composer test
 
 ## Lisensi
 
-MIT © MOE (MindOfEmanizer)
+MIT Â© MOE (MindOfEmanizer)
