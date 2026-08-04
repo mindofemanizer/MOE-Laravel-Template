@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "moe/laravel-template",
     "description":  "MOE document template engine for Laravel â€” placeholder/Blade, variables, PDF export.",
     "type":  "library",
