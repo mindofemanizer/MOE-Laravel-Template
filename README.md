@@ -4,13 +4,13 @@ Package template engine untuk Laravel — placeholder & Blade, variabel dinamis,
 
 ## Persyaratan
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Laravel `^11 | ^12 | ^13`
 
 ## Instalasi
 
 ```bash
-composer require moe/laravel-template:dev-main
+composer require moe/laravel-template:^1.0
 php artisan vendor:publish --provider="Moe\\Template\\TemplateServiceProvider" --tag="moe-template-config"
 php artisan migrate
 ```
@@ -129,3 +129,5 @@ composer test
 ## Lisensi
 
 MIT © MOE (MindOfEmanizer)
+
+> **Catatan keamanan (`BladeEngine`):** Engine Blade menggunakan `Blade::render()` bawaan Laravel yang dapat mengeksekusi directive PHP. Gunakan **hanya untuk template tepercaya** yang dikelola developer — jangan pernah meneruskan input user mentah ke `BladeEngine`.
