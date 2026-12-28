@@ -4,9 +4,17 @@ declare(strict_types=1);
 
 namespace Moe\Template\Engines;
 
+use Illuminate\Support\Facades\Blade;
 use Illuminate\View\Factory;
 use Moe\Template\Contracts\TemplateEngineInterface;
 
+/**
+ * Renders Blade template strings using Laravel's native Blade::render().
+ *
+ * WARNING: Only pass trusted, developer-managed templates to this engine.
+ * Blade directives and PHP expressions are executed; do not pass untrusted
+ * user-supplied input directly.
+ */
 class BladeEngine implements TemplateEngineInterface
 {
     public function __construct(
@@ -15,9 +23,7 @@ class BladeEngine implements TemplateEngineInterface
 
     public function render(string $content, array $data = []): string
     {
-        $compiled = $this->compileBladeString($content, $data);
-
-        return $compiled;
+        return Blade::render($content, $data);
     }
 
     public function name(): string
@@ -30,17 +36,5 @@ class BladeEngine implements TemplateEngineInterface
         preg_match_all('/\{\{\s*\$?(\w+)\s*\}\}/', $content, $matches);
 
         return $matches[1] ?? [];
-    }
-
-    protected function compileBladeString(string $content, array $data = []): string
-    {
-        $compiled = \Illuminate\Support\Facades\Blade::compileString($content);
-
-        ob_start();
-        extract($data, EXTR_SKIP);
-        eval('?>' . $compiled);
-        $result = ob_get_clean();
-
-        return $result ?: '';
     }
 }
